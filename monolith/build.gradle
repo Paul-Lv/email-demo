@@ -1,0 +1,36 @@
+dependencies {
+    implementation project(':common')
+    // Spring Boot starters
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+
+    // Kafka
+    implementation 'org.springframework.kafka:spring-kafka'
+
+    // MinIO (S3 client)
+    implementation 'io.minio:minio:8.5.7'
+
+    // PostgreSQL
+    runtimeOnly 'org.postgresql:postgresql'
+
+    // Liquibase (миграции БД)
+    implementation 'org.liquibase:liquibase-core'
+
+    // Micrometer + Prometheus (метрики)
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+    implementation 'io.micrometer:micrometer-registry-prometheus'
+
+    // Jackson для JSON
+    implementation 'com.fasterxml.jackson.core:jackson-databind'
+
+    // Для multipart file upload
+    implementation 'commons-fileupload:commons-fileupload:1.5'
+
+    // Логирование
+    implementation 'org.slf4j:slf4j-api'
+}
+
+bootJar {
+    archiveFileName = 'monolith.jar'
+}

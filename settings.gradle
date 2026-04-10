@@ -1,0 +1,4 @@
+rootProject.name = "email-demo"
+include("monolith")
+include("email-ms")
+include 'common'
